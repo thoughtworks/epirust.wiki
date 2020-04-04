@@ -1,0 +1,15 @@
+
+Wiki
+====
+
+Welcome to the EpiRust wiki!
+
+What is EpiRust?
+==============
+
+EpiRust is an open-source fast agent-based simulation framework to model epidemics in large-scale cities. Using this framework, researchers can model diseases like smallpox, H1N1, and now COVID-19. A researcher can simulate a disease model for a city with a population of up to a few million agents using commodity hardware like laptops and desktops.
+
+Links
+=====
+
+Motivation Behind EpiRust
