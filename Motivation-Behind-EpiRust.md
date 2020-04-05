@@ -30,6 +30,7 @@ To address these problems, scientists are developing relatively new methods such
 
 In the second half of 2019, we at E4R developed an agent-based simulation to model spread of smallpox disease, which could spread over a virtual population of up to 10,000 agents. We modeled each agent living its own life (figure 6a) such as following the daily routine of home activities including sleep (yellow area), commutation (grey area), office work (blue area), and so on. For commutation, each agent has an option to take either public or private transportation, and when such choices are made, it alters the probability of catching a disease. Once caught, the infected person can pass to others, which may not happen immediately due to incubation period as per the model. To contain the spread of a disease, many interventions are modeled; for example, mass vaccination, quarantine or isolation, and so on. We used a framework namely **GAMA** for this development. To help understand the dynamics of a simulation run, we added visualization (see figure 6b) which are supported by GAMA. 
 
+[[images/simulation.png]]
 
 However, we felt the overall simulation was slower than our anticipation. For 10,000 agents, the simulation took approximately 60 minutes to complete on a 128-core server using all the 128 cores. To achieve our target to simulate a large population representing a city like Pune, we decided to implement our own framework ground-up using the **Rust** programming language. 
 
