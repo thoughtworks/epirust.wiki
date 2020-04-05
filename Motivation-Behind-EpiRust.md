@@ -16,6 +16,7 @@ Even simple mathematical models offer important insights into disease spread.
 
 These models are called as [Compartmentalized Models](https://en.wikipedia.org/wiki/Compartmental_models_in_epidemiology), in that an individual moves from one compartment to another; from susceptible to infected to recovered in this [SIR model](https://en.wikipedia.org/wiki/Compartmental_models_in_epidemiology#The_SIR_model) (figure 3). Other similar models are Susceptible-Exposed-Infected-Recovered (SEIR), Susceptible-Infected-Susceptible (SIS), and so on. 
 
+[[images/SIR.png]]
 
 However, these differential equations based models have many short-comings, and a critical one is that they fail to model how an epidemic **actually** spreads. A disease spreads via contacts, either by an infected person, substance, or by an intermediary (a vector in epidemiology jargon) such as mosquitoes. Such interactions have boundaries in that people must come together, or touch infected substances, which cannot be modeled by differential equations. 
 
@@ -25,7 +26,7 @@ To address these problems, scientists are developing relatively new methods such
 
 **ThoughtWorks’ Engineering for Research initiative (E4R)** being interested in such challenges started exploring agent-based modelling for large-scale epidemiological simulations sometime around the mid-2019, with a goal to develop ideas and implementations around efficient, flexible and robust simulation models. 
 
-
+[[images/agent-based modeling.png]]
 
 In the second half of 2019, we at E4R developed an agent-based simulation to model spread of smallpox disease, which could spread over a virtual population of up to 10,000 agents. We modeled each agent living its own life (figure 6a) such as following the daily routine of home activities including sleep (yellow area), commutation (grey area), office work (blue area), and so on. For commutation, each agent has an option to take either public or private transportation, and when such choices are made, it alters the probability of catching a disease. Once caught, the infected person can pass to others, which may not happen immediately due to incubation period as per the model. To contain the spread of a disease, many interventions are modeled; for example, mass vaccination, quarantine or isolation, and so on. We used a framework namely **GAMA** for this development. To help understand the dynamics of a simulation run, we added visualization (see figure 6b) which are supported by GAMA. 
 
