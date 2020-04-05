@@ -12,4 +12,4 @@ EpiRust is an open-source fast agent-based simulation framework to model epidemi
 Links
 =====
 
-Motivation Behind EpiRust
+[Motivation Behind EpiRust](https://github.com/thoughtworks/epirust/wiki/Motivation-Behind-EpiRust)
