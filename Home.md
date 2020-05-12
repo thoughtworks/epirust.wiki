@@ -13,3 +13,5 @@ Links
 =====
 
 [Motivation Behind EpiRust](https://github.com/thoughtworks/epirust/wiki/Motivation-Behind-EpiRust)
+
+[Epidemiological Research: Terms and Concepts](https://link.springer.com/book/10.1007%2F978-94-007-1171-6)
