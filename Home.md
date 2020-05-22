@@ -15,3 +15,5 @@ Links
 [Motivation Behind EpiRust](https://github.com/thoughtworks/epirust/wiki/Motivation-Behind-EpiRust)
 
 [Epidemiological Research: Terms and Concepts](https://link.springer.com/book/10.1007%2F978-94-007-1171-6)
+
+[Why Model? - Joshua M. Epstein](http://jasss.soc.surrey.ac.uk/11/4/12.html)
