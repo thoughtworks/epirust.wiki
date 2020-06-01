@@ -63,7 +63,7 @@ When generating a population automatically, you can specify the `public_transpor
 ```
 
 When reading a CSV population, specify the file path relative to the working directory from where the application is run. Column mapping currently is not implemented, so make sure that the csv file contains the columns: `ind` (an index or serial number), `age`, `working`, and `pub_transport`
-```
+```json
  "population": {
     "Csv": {
       "file": "config/pune_population.csv",
@@ -74,6 +74,25 @@ When reading a CSV population, specify the file path relative to the working dir
 ```
 
 ## Disease
+EpiRust currently uses a 9-compartment model (used for COVID-19), with the following stages: Susceptible, Exposed, Presymptomatic infected, Asymptomatic infected, Infected with high severity, Infected with low severity, Hospitalized, Recovered and Dead.
+
+The values and rates for the transitions between these compartments can be configured under the disease json:
+```json
+"disease": {
+    "death_rate": 0.035,
+    "percentage_asymptomatic_population": 0.3,
+    "exposed_duration": 48,
+    "last_day": 26,
+    "asymptomatic_last_day": 9,
+    "mild_infected_last_day": 12,
+    "regular_transmission_rate": 0.25,
+    "pre_symptomatic_duration": 48,
+    "percentage_severe_infected_population": 0.3,
+    "high_transmission_start_day": 6,
+    "high_transmission_rate": 0.25,
+    "regular_transmission_start_day": 5
+  }
+```
 
 ## Geography
 
