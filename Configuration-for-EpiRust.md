@@ -1,0 +1,84 @@
+# Single Engine Mode
+The EpiRust engine accepts a configuration file using the `-c` flag. This is a JSON file which defines the population, disease dynamics, interventions etc. The schema of the file may keep changing as the program is developed, so if you face errors, you may refer to the `engine/config` folder in the source for the updated schema.
+
+Here's what an example configuration looks like:
+```json
+{
+  "output_file": "simulation_default_config",
+  "population": {
+    "Auto": {
+      "number_of_agents": 10000,
+      "public_transport_percentage": 0.2,
+      "working_percentage": 0.7
+    }
+  },
+  "disease": {
+    "death_rate": 0.035,
+    "percentage_asymptomatic_population": 0.3,
+    "exposed_duration": 48,
+    "last_day": 26,
+    "asymptomatic_last_day": 9,
+    "mild_infected_last_day": 12,
+    "regular_transmission_rate": 0.25,
+    "pre_symptomatic_duration": 48,
+    "percentage_severe_infected_population": 0.3,
+    "high_transmission_start_day": 6,
+    "high_transmission_rate": 0.25,
+    "regular_transmission_start_day": 5
+  },
+  "geography_parameters": {
+    "grid_size": 250,
+    "hospital_beds_percentage": 0.003
+  },
+  "hours": 10000,
+  "interventions": [
+    {
+      "Lockdown": {
+        "at_number_of_infections": 100,
+        "essential_workers_population": 0.1
+      }
+    }
+  ],
+  "starting_infections": {
+    "exposed": 1,
+    "infected_mild_asymptomatic": 0,
+    "infected_mild_symptomatic": 0,
+    "infected_severe": 0
+  }
+}
+```
+
+## Population
+EpiRust can generate a population automatically, or a synthetic population can be supplied as an external CSV file.
+
+When generating a population automatically, you can specify the `public_transport_percentage` and `working_percentage` to value between 0-1, representing the number of people using public transport and working respectively.
+```json
+"population": {
+    "Auto": {
+      "number_of_agents": 10000,
+      "public_transport_percentage": 0.2,
+      "working_percentage": 0.7
+    }
+  }
+```
+
+When reading a CSV population, specify the file path relative to the working directory from where the application is run. Column mapping currently is not implemented, so make sure that the csv file contains the columns: `ind` (an index or serial number), `age`, `working`, and `pub_transport`
+```
+ "population": {
+    "Csv": {
+      "file": "config/pune_population.csv",
+      "cols": [
+      ]
+    }
+  }
+```
+
+## Disease
+
+## Geography
+
+## Interventions
+
+## Starting Infections
+
+## Miscellaneous
