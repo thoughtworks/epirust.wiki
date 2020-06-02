@@ -95,6 +95,15 @@ The values and rates for the transitions between these compartments can be confi
 ```
 
 ## Geography
+This section defines the size of the grid and the percentage of hospital beds available in the region. The Grid is divided into a home area, work area, public transport area and hospital area. Currently the size of these areas are not configurable from the JSON, but can be modified in the source in [constants.rs](https://github.com/thoughtworks/epirust/blob/master/engine/src/constants.rs)
+
+```json
+"geography_parameters": {
+    "grid_size": 250,
+    "hospital_beds_percentage": 0.003
+}
+```
+
 
 ## Interventions
 
