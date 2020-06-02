@@ -106,7 +106,36 @@ This section defines the size of the grid and the percentage of hospital beds av
 
 
 ## Interventions
+EpiRust supports the following kinds of interventions:
+
+### Lockdown
+
+This will halt the normal movement of agents across the grid. However, essential workers are still allowed to commute and work.
+
+```json
+"Lockdown": {
+    "at_number_of_infections": 100,
+    "essential_workers_population": 0.1
+}
+```
+
+In this example, a lockdown will be triggered when the number of infections reach 100, and 0.1 of the population will be treated as essential workers.
+
+The lockdown will be lifted when the number of infections drops below the threshold.
+
+### Vaccination
+
+When configured, a vaccination will be triggered at a specified simulation hour, for a percentage of the population.
+
+```json
+"Vaccinate": {
+    "at_hour": 5000,
+    "percent": 0.2
+}
+```
+
 
 ## Starting Infections
+
 
 ## Miscellaneous
