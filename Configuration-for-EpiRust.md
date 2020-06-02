@@ -134,8 +134,23 @@ When configured, a vaccination will be triggered at a specified simulation hour,
 }
 ```
 
+### Hospital expansion
+(TODO)
+
 
 ## Starting Infections
+Sets the number of starting infections in the specified disease compartments. This can be useful when starting a simulation for a region based on actual data.
+
+```json
+"starting_infections": {
+    "exposed": 55,
+    "infected_mild_asymptomatic": 0,
+    "infected_mild_symptomatic": 0,
+    "infected_severe": 0
+}
+```
+
+Currently, only the exposed and infected compartments can be set for starting infections. In the example above, the simulation will start with 55 exposed agents.
 
 
 ## Miscellaneous
