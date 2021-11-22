@@ -31,7 +31,7 @@ Simulations for benchmarks has been run on Gondor.
 
 -------------------------------
 
-## Parallel chunks and Parallel tier comparison
+## Parallel chunks and Parallel iter comparison
 ### Date: 7th Oct 2021
 
 #### Prologue
