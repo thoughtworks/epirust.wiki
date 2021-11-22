@@ -1,0 +1,54 @@
+branch,impl,chunk_size,agents,hours,iteration/second,no. of threads
+mini_epirust - hashmap,par_chunks,1000,150000,1080,10.60,4
+mini_epirust - hashmap,par_chunks,1000,150000,1080,10.34,4
+mini_epirust - hashmap,par_chunks,500,150000,1080,11.47,4
+mini_epirust - hashmap,par_chunks,100,150000,1080,11.03,4
+mini_epirust - hashmap,par_chunks,300,150000,1080,10.94,4
+mini_epirust - hashmap,par_chunks,700,150000,1080,10.89,4
+mini_epirust - hashmap,par_chunks,1000,150000,1080,12.50,5
+mini_epirust - hashmap,par_chunks,1000,150000,1080,12.53,5
+mini_epirust - hashmap,par_chunks,1000,150000,1080,6.54,2
+mini_epirust - hashmap,par_chunks,1000,150000,1080,6.32,2
+mini_epirust - hashmap,par_chunks,30000,150000,1080,7.44,4
+mini_epirust - hashmap,par_chunks,30000,150000,1080,7.44,4
+mini_epirust - hashmap,par_chunks,30000,150000,1080,5.43,2
+mini_epirust - hashmap,par_chunks,30000,150000,1080,5.47,2
+mini_epirust - hashmap,par_chunks,50000,150000,1080,8.55,4
+mini_epirust - hashmap,par_chunks,50000,150000,1080,8.64,4
+mini_epirust - hashmap,par_chunks,50000,150000,1080,5.08,2
+mini_epirust - hashmap,par_chunks,50000,150000,1080,5.01,2
+mini_epirust - hashmap,par_chunks,50000,150000,1080,8.64,3
+mini_epirust - hashmap,par_chunks,50000,150000,1080,8.87,3
+mini_epirust - hashmap,par_chunks,30000,150000,1080,11.58,5
+mini_epirust - hashmap,par_chunks,30000,150000,1080,11.79,5
+mini_epirust - hashmap,par_chunks,37500,150000,1080,9.79,4
+mini_epirust - hashmap,par_chunks,37500,150000,1080,9.97,4
+mini_epirust - hashmap,par_chunks,75000,150000,1080,6.13,2
+mini_epirust - hashmap,par_chunks,75000,150000,1080,5.50,2
+mini_epirust - hashmap,par_iter,1,150000,1080,5.53,2
+mini_epirust - hashmap,par_iter,1,150000,1080,6.40,2
+mini_epirust - hashmap,par_iter,1,150000,1080,10.68,4
+mini_epirust - hashmap,par_iter,1,150000,1080,10.49,4
+mini_epirust - hashmap,par_iter,1,150000,1080,12.46,5
+mini_epirust - hashmap,par_iter,,150000,1080,12.49,5
+,,,,,,
+mini_epirust - hashmap,par_chunks,1000,1350000,1080,0.49,2
+mini_epirust - hashmap,par_chunks,1000,1350000,1080,0.88,4
+mini_epirust - hashmap,par_chunks,30000,1350000,1080,1.04,4
+mini_epirust - hashmap,par_chunks,30000,1350000,1080,0.61,2
+mini_epirust - hashmap,par_chunks,50000,1350000,1080,0.93,4
+mini_epirust - hashmap,par_chunks,50000,1350000,1080,0.59,2
+mini_epirust - hashmap,par_chunks,100000,1350000,1080,0.46,2
+mini_epirust - hashmap,par_chunks,100000,1350000,1080,0.92,4
+mini_epirust - hashmap,par_chunks,20000,1350000,1080,1.01,4
+mini_epirust - hashmap,par_iter,1,1350000,1080,1.03,4
+mini_epirust - hashmap,par_iter,1,1350000,1080,0.60,2
+mini_epirust - hashmap,par_chunks,1,1350000,1080,1.08,4
+mini_epirust - hashmap,par_chunks,10,1350000,1080,1.06,4
+,,,,,,
+mini_epirust-dashmap,par_iter,,1350000,1080,0.40,2
+mini_epirust-dashmap,par_iter,,1350000,1080,0.53,4
+mini_epirust-dashmap,par_chunks,20000,1350000,1080,0.53,4
+mini_epirust-dashmap,par_chunks,100000,1350000,1080,0.54,4
+mini_epirust-dashmap,par_chunks,1000,1350000,1080,0.67,4
+mini_epirust-dashmap,par_chunks,1000,1350000,1080,0.55,4
